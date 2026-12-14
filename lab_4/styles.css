@@ -1,0 +1,38 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 25px;
+  line-height: 1.6;
+}
+
+h1 {
+  color: #333;
+}
+
+form {
+  max-width: 600px;
+}
+
+input,
+textarea {
+  padding: 6px;
+  margin-top: 5px;
+}
+
+textarea {
+  display: block;
+}
+
+fieldset {
+  margin-bottom: 15px;
+}
+
+button {
+  padding: 7px 14px;
+  margin-right: 5px;
+  cursor: pointer;
+}
+
+picture img {
+  max-width: 100%;
+  height: auto;
+}
