@@ -1,0 +1,39 @@
+i, em, span, b, strong {
+    color: green;
+    text-decoration: underline;
+}
+
+ol, ul {
+    border: 1px solid lightcoral;
+}
+
+img {
+    width: 100%;
+    max-width: 100%;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: white;
+}
+
+h2 {
+    color: #333333;
+}
+
+ol, ul {
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 4px;
+}
+
+a {
+    color: blue;
+}
+
+p {
+    line-height: 1.5;
+}
